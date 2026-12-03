@@ -33,11 +33,13 @@ F_\alpha\rho_c+\rho_cF_\alpha-2\langle F_\alpha\rangle_c\rho_c.
 Set $`F=\sqrt{\kappa}A`$ for the combined current. Multiplying the infinitesimal state update by the increment $`dY_f(s)`$ and averaging conditionally at time $`s`$ inserts $`F\rho_c+\rho_c F`$ times $`ds`$. The current drift supplies the $`2\langle F\rangle_c\rho_c`$ term that cancels the subtraction in the innovation coefficient. Averaging future increments propagates the resulting signed operator by $`e^{t\mathcal L}`$, since the unobserved propagation is linear. For strictly positive separation $`t`$, the covariance density therefore satisfies
 
 ```math
+\begin{aligned}
 \frac{\mathbb E[dY_f(t_2)dY_f(t_1)]}{dt_2\,dt_1}
-=2\mathrm{tr}\!\left[F e^{t\mathcal L}(F\rho_*+\rho_*F)\right]
-=4\kappa\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right]
-=\kappa C_L(t),
-\qquad C_L(t)=4\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right].
+ &=2\mathrm{tr}\!\left[F e^{t\mathcal L}(F\rho_*+\rho_*F)\right]\\
+ &=4\kappa\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right]
+ =\kappa C_L(t),\\[2pt]
+C_L(t)&=4\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right].
+\end{aligned}
 ```
 
 Here $`t=t_2-t_1\gt 0`$. The identity state commutes with $`A`$, and each centered occupation has variance $`1/4`$ in that state. The normalized covariance has $`C_L(0)=1`$ by continuity from positive lags. The white-noise contact term lies on the equal-time diagonal and contributes zero to disjoint-bin products. The [relative walk](model-and-walk.md) evaluates $`C_L(t)`$ and retains the backaction of all measurements between the two bins.
