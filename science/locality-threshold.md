@@ -1,12 +1,12 @@
 # The detector span threshold
 
-Let $`\ell(L)`$ be the largest permitted span of each physical detector profile. A profile of span $`\ell`$ is supported in one contiguous cyclic arc of at most $`\ell`$ sites. The detector array must have translation-invariant Gram matrix and fixed gain $`\lambda_q=\kappa>0`$ at $`q=2\pi/L`$. The dynamics and current normalization are given in [the model](model-and-walk.md).
+Let $`\ell(L)`$ be the largest permitted span of each physical detector profile. A profile of span $`\ell`$ is supported in one contiguous cyclic arc of at most $`\ell`$ sites. The detector array must have translation-invariant Gram matrix and fixed gain $`\lambda_q=\kappa\gt 0`$ at $`q=2\pi/L`$. The dynamics and current normalization are given in [the model](model-and-walk.md).
 
 There exists an array for which $`C_L(\tau/v_q)\to J_0(\tau)`$ uniformly on bounded scaled lags if and only if $`\ell(L)/L^{1/3}\to\infty`$. Translated parabolic profiles realize the sufficient range. When $`\ell=o(L^{1/3})`$, every admissible array instead gives the flat limit $`C_L(\tau/v_q)\to 1`$. At the critical scale $`\ell\sim c L^{1/3}`$, the parabolic profiles attain a limiting return curve with an explicit quadratic damping potential.
 
 ## Finite-support bound and optimum
 
-Take $`1\le\ell<L`$ and set $`\mathsf A_\ell=2I-S_0-S_0^\mathsf T`$, the Dirichlet Laplacian on a path of $`\ell`$ sites. Here $`S_0`$ shifts by one with zero filling at the boundary. Rotate each profile into its supporting arc and extend by zero if its span is shorter. Its values $`h\in\mathbb R^\ell`$ then satisfy
+Take $`1\le\ell\lt L`$ and set $`\mathsf A_\ell=2I-S_0-S_0^\mathsf T`$, the Dirichlet Laplacian on a path of $`\ell`$ sites. Here $`S_0`$ shifts by one with zero filling at the boundary. Rotate each profile into its supporting arc and extend by zero if its span is shorter. Its values $`h\in\mathbb R^\ell`$ then satisfy
 
 ```math
 \|Tg-g\|_2^2=h^\mathsf T\mathsf A_\ell h,
@@ -41,7 +41,7 @@ Indeed, after setting $`w=\mathsf A_\ell^{1/2}h`$, the ratio is the Rayleigh quo
 d_{1,\min}=\frac{\kappa}{2\eta_\ell(q)}.
 ```
 
-For the simpler parabolic construction use $`h=p`$ in the same recipe. Its centered Fourier amplitude is real by reflection symmetry. For $`q\ell\to 0`$, this amplitude equals $`\sum_j p_j[1+O((q\ell)^2)]`$, since the centered cosine differs uniformly from one by $`O((q\ell)^2)`$. The difference energy is $`p^\mathsf T\mathsf A_\ell p=\sum_j p_j`$. Hence the parabola attains the lower bound on $`d_1`$ to relative error $`O((q\ell)^2)`$. More generally, if $`\ell\le L/4`$, the cosine is uniformly bounded below by $`\cos(\pi/4)>0`$ on the supporting arc. This gives $`d_1=O(\kappa/\ell^3)`$ there.
+For the simpler parabolic construction use $`h=p`$ in the same recipe. Its centered Fourier amplitude is real by reflection symmetry. For $`q\ell\to 0`$, this amplitude equals $`\sum_j p_j[1+O((q\ell)^2)]`$, since the centered cosine differs uniformly from one by $`O((q\ell)^2)`$. The difference energy is $`p^\mathsf T\mathsf A_\ell p=\sum_j p_j`$. Hence the parabola attains the lower bound on $`d_1`$ to relative error $`O((q\ell)^2)`$. More generally, if $`\ell\le L/4`$, the cosine is uniformly bounded below by $`\cos(\pi/4)\gt 0`$ on the supporting arc. This gives $`d_1=O(\kappa/\ell^3)`$ there.
 
 ## From adjacent damping to the measured covariance
 
@@ -64,7 +64,7 @@ The lower bound uses $`1-e^{-xu}\ge (1-e^{-1})u\min(x,1)`$ for $`0\le u\le 1`$. 
 \Delta C_L(\tau_*)\ge c_*\min(d_1\tau_*/v_q,1)
 ```
 
-for a constant $`c_*>0`$. The upper and lower bounds give an exact criterion for a sequence of arrays to reproduce the bare curve on bounded scaled lags, namely $`d_1/v_q\to0`$.
+for a constant $`c_*\gt 0`$. The upper and lower bounds give an exact criterion for a sequence of arrays to reproduce the bare curve on bounded scaled lags, namely $`d_1/v_q\to0`$.
 
 Since $`v_q\sim 4\pi J/L`$, the finite-support bound forces $`\ell/L^{1/3}\to\infty`$ for any preserving array. In the other direction, for such a span cap, use a parabolic array of span $`\min\{\ell,\lfloor L/4\rfloor\}`$. Then $`d_1/v_q=O(L/\ell^3)`$ when $`\ell\le L/4`$ and $`O(L^{-2})`$ when the smaller span $`\lfloor L/4\rfloor`$ is used. The covariance upper bound and convergence of the bare target prove sufficiency. For necessity, a sequence that fails the span condition has a subsequence with $`\ell=O(L^{1/3})`$, on which the fixed-lag lower bound separates the measured curve from the bare one.
 
@@ -72,7 +72,7 @@ When $`\ell=o(L^{1/3})`$, the same support bound forces $`d_1/v_q\to\infty`$. Fo
 
 ## Critical parabolic array
 
-Take $`\ell\sim c L^{1/3}`$ with $`0<c<\infty`$. The parabola attains $`d_1\sim 6\kappa/\ell^3`$. For each fixed integer $`r`$,
+Take $`\ell\sim c L^{1/3}`$ with $`0\lt c\lt \infty`$. The parabola attains $`d_1\sim 6\kappa/\ell^3`$. For each fixed integer $`r`$,
 
 ```math
 \frac{d_r}{d_1}\longrightarrow r^2,
@@ -106,7 +106,7 @@ d_r=\frac{2\kappa}{L}(1-\cos qr),
 
 This gives an $`O(L^{-2})`$ covariance bias relative to the finite-ring bare dynamics, uniformly on bounded scaled lags. Within the unrestricted-span class these two modes also minimize each $`d_r`$ individually, because adding any other Fourier eigenvalue adds a nonnegative term to the rate.
 
-For these two modes the leading signed bias is explicit. At fixed $`\tau>0`$ the ratio $`d_r/d_1=(1-\cos qr)/(1-\cos q)`$ tends to $`r^2`$ at each fixed separation. Divide the path difference by $`d_1/v_q`$ and expand each path's damping to first order. The absolute coefficients are dominated by $`m^2\tau^{m+1}/m!`$, allowing the line limit and first-order expansion inside the sum. With $`U(s)=\exp[s(S-S^{-1})/2]`$ on the line, the limit is
+For these two modes the leading signed bias is explicit. At fixed $`\tau\gt 0`$ the ratio $`d_r/d_1=(1-\cos qr)/(1-\cos q)`$ tends to $`r^2`$ at each fixed separation. Divide the path difference by $`d_1/v_q`$ and expand each path's damping to first order. The absolute coefficients are dominated by $`m^2\tau^{m+1}/m!`$, allowing the line limit and first-order expansion inside the sum. With $`U(s)=\exp[s(S-S^{-1})/2]`$ on the line, the limit is
 
 ```math
 \lim_{L\to\infty}\frac{\Delta C_L(\tau)}{d_1/v_q}

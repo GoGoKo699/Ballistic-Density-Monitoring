@@ -18,19 +18,19 @@ The publisher's book and chapter pages give bibliographic and access information
 Use one fixed real density profile $`g_\alpha(x)`$ for each meter. Its Hermitian coupling operator is $`F_\alpha=\sum_xg_\alpha(x)(n_x-1/2)`$, where $`n_x`$ counts fermions at site $`x`$. In the book's vacuum homodyne convention, the measured quadrature of a channel operator $`c`$ is $`c+c^\dagger`$. For a channel with $`c=F_\alpha`$, the quadrature is $`2F_\alpha`$. The project uses a time-integrated record.
 
 ```math
-dY_\alpha(t)=2\operatorname{Tr}(F_\alpha\rho_c(t))\,dt+dW_\alpha(t).
+dY_\alpha(t)=2\mathrm{tr}(F_\alpha\rho_c(t))\,dt+dW_\alpha(t).
 ```
 
 Here $`\rho_c`$ is the state conditioned on the past record and the independent Wiener increments $`dW_\alpha`$ have variance $`dt`$. On averaging the conditional evolution, each channel contributes the dissipator $`\mathcal D[F](\rho)=F\rho F-\{F^2,\rho\}/2`$. The unconditional stationary state in this model is $`\rho_*=I/2^L`$.
 
-Write $`G_{\alpha x}=g_\alpha(x)`$ and $`K=G^{\mathsf T}G`$. For translation-invariant $`K`$, a real unit cosine or sine profile $`f`$ at wave number $`q`$ has $`Kf=\kappa f`$, where $`\kappa>0`$ is the required mode gain. The weighted sum with coefficients $`Gf/\sqrt\kappa`$ has unit shot noise and mean drift $`2\sqrt\kappa\langle A_f\rangle_c`$, where $`A_f=\sum_xf_x(n_x-1/2)`$. Thus the same gain convention applies to site meters, overlapping block meters, and the two full Fourier-mode meters.
+Write $`G_{\alpha x}=g_\alpha(x)`$ and $`K=G^{\mathsf T}G`$. For translation-invariant $`K`$, a real unit cosine or sine profile $`f`$ at wave number $`q`$ has $`Kf=\kappa f`$, where $`\kappa\gt 0`$ is the required mode gain. The weighted sum with coefficients $`Gf/\sqrt\kappa`$ has unit shot noise and mean drift $`2\sqrt\kappa\langle A_f\rangle_c`$, where $`A_f=\sum_xf_x(n_x-1/2)`$. Thus the same gain convention applies to site meters, overlapping block meters, and the two full Fourier-mode meters.
 
 ## From the record to the theorem
 
 At positive lag, a homodyne insertion acts on the state through an anticommutator with the channel operator. The maximally mixed state commutes with $`A_f`$. This turns the current covariance into a stationary density correlation propagated by the measured Liouvillian. In units of the equal-time density variance, it is
 
 ```math
-C_L(t)=4\operatorname{Tr}\!\left[A_f e^{t\mathcal L}(A_f\rho_*)\right].
+C_L(t)=4\mathrm{tr}\!\left[A_f e^{t\mathcal L}(A_f\rho_*)\right].
 ```
 
 The positive-lag current covariance of the projected unit-noise current is $`\kappa C_L(t)`$ in the distributional current convention. Disjoint finite bins avoid the singular equal-time Wiener term. This construction provides the observable used for the benchmark without conditioning on particular outcomes.

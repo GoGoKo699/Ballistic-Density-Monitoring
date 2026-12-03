@@ -13,7 +13,7 @@ dY_\alpha(s)=2\langle F_\alpha\rangle_c\,ds+dW_\alpha(s).
 
 The Wiener innovations are independent across physical channels. The unconditioned generator is $`\mathcal L(\rho)=-i[H,\rho]+\sum_\alpha\mathcal D[F_\alpha](\rho)`$, with $`\mathcal D[F](\rho)=F\rho F-\{F^2,\rho\}/2`$. Hermiticity makes the generator unital, so $`\rho_*=I/2^L`$ is stationary. An independent preparation can sample a uniformly random occupation bit string in each run, averaging to $`\rho_*`$.
 
-At the longest nonzero wave number $`q=2\pi/L`$ on the ring with $`L\ge5`$, choose either real, unit-norm Fourier profile $`f_x=\sqrt{2/L}\cos(qx)`$ or $`f_x=\sqrt{2/L}\sin(qx)`$. A real translation-invariant Gram matrix has $`Kf=\lambda_q f`$. The matched gain is $`\kappa=\lambda_q>0`$. Define
+At the longest nonzero wave number $`q=2\pi/L`$ on the ring with $`L\ge5`$, choose either real, unit-norm Fourier profile $`f_x=\sqrt{2/L}\cos(qx)`$ or $`f_x=\sqrt{2/L}\sin(qx)`$. A real translation-invariant Gram matrix has $`Kf=\lambda_q f`$. The matched gain is $`\kappa=\lambda_q\gt 0`$. Define
 
 ```math
 A=\sum_x f_x(n_x-1/2),\qquad
@@ -34,17 +34,17 @@ Set $`F=\sqrt{\kappa}A`$ for the combined current. Multiplying the infinitesimal
 
 ```math
 \frac{\mathbb E[dY_f(t_2)dY_f(t_1)]}{dt_2\,dt_1}
-=2\operatorname{tr}\!\left[F e^{t\mathcal L}(F\rho_*+\rho_*F)\right]
-=4\kappa\operatorname{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right]
+=2\mathrm{tr}\!\left[F e^{t\mathcal L}(F\rho_*+\rho_*F)\right]
+=4\kappa\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right]
 =\kappa C_L(t),
-\qquad C_L(t)=4\operatorname{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right].
+\qquad C_L(t)=4\mathrm{tr}\!\left[A e^{t\mathcal L}(A\rho_*)\right].
 ```
 
-Here $`t=t_2-t_1>0`$. The identity state commutes with $`A`$, and each centered occupation has variance $`1/4`$ in that state. The normalized covariance has $`C_L(0)=1`$ by continuity from positive lags. The white-noise contact term lies on the equal-time diagonal and contributes zero to disjoint-bin products. The [relative walk](model-and-walk.md) evaluates $`C_L(t)`$ and retains the backaction of all measurements between the two bins.
+Here $`t=t_2-t_1\gt 0`$. The identity state commutes with $`A`$, and each centered occupation has variance $`1/4`$ in that state. The normalized covariance has $`C_L(0)=1`$ by continuity from positive lags. The white-noise contact term lies on the equal-time diagonal and contributes zero to disjoint-bin products. The [relative walk](model-and-walk.md) evaluates $`C_L(t)`$ and retains the backaction of all measurements between the two bins.
 
 ## Finite bins and independent records
 
-Choose physical bin width $`\Delta>0`$ and center separation $`t>\Delta`$. For a bin $`B`$ of width $`\Delta`$, record
+Choose physical bin width $`\Delta\gt 0`$ and center separation $`t\gt \Delta`$. For a bin $`B`$ of width $`\Delta`$, record
 
 ```math
 X_B=\frac{\int_B dY_f(s)}{\sqrt{\kappa}\,\Delta}.
@@ -60,10 +60,10 @@ The bin means vanish in the stationary ensemble. Taking $`B_1=[0,\Delta]`$ and $
 The variance of each product is bounded independently of $`L`$ at fixed gain and bin width. In the occupation basis the variables $`n_x-1/2`$ are independent symmetric signs of magnitude $`1/2`$ under $`\rho_*`$, giving
 
 ```math
-\operatorname{tr}(A^4\rho_*)=\frac{3-2\sum_x f_x^4}{16}\le\frac3{16}.
+\mathrm{tr}(A^4\rho_*)=\frac{3-2\sum_x f_x^4}{16}\le\frac3{16}.
 ```
 
-For the drift part of $`X_B`$, Jensen's inequality for time averaging and for the spectral distribution of $`A`$ in $`\rho_c(s)`$ bounds its fourth moment by $`16\operatorname{tr}(A^4\rho_*)\le3`$. The shot-noise part is a Wiener increment divided by $`\sqrt{\kappa}\Delta`$ and has fourth moment $`3/(\kappa\Delta)^2`$. The triangle inequality for the fourth-moment norm combines the bounds without an independence assumption between drift and noise. Cauchy–Schwarz then bounds the product's second moment by $`3(1+1/\sqrt{\kappa\Delta})^4`$.
+For the drift part of $`X_B`$, Jensen's inequality for time averaging and for the spectral distribution of $`A`$ in $`\rho_c(s)`$ bounds its fourth moment by $`16\mathrm{tr}(A^4\rho_*)\le3`$. The shot-noise part is a Wiener increment divided by $`\sqrt{\kappa}\Delta`$ and has fourth moment $`3/(\kappa\Delta)^2`$. The triangle inequality for the fourth-moment norm combines the bounds without an independence assumption between drift and noise. Cauchy–Schwarz then bounds the product's second moment by $`3(1+1/\sqrt{\kappa\Delta})^4`$.
 
 For additive statistical error $`\varepsilon`$ with failure probability at most $`\delta`$, a median of means uses $`O(\varepsilon^{-2}\log(1/\delta))`$ independent trajectories at fixed $`\kappa,\Delta`$. Each trajectory takes time $`t+\Delta`$, which is $`\Theta(L)`$ at a fixed positive ballistic lag $`\tau=v_q t`$, where $`v_q=4J\sin(q/2)`$. These costs are per chosen lag. The stated record count controls the statistical error in the binned covariance. The systematic error relative to bare evolution is governed by the [locality threshold](locality-threshold.md).
 
@@ -78,10 +78,10 @@ The aggregate squared physical coupling and the number of physical detector chan
 ```math
 \kappa=\frac1L\sum_\alpha\left|\sum_x g_\alpha(x)e^{iqx}\right|^2
 \le\frac{\ell}{L}\sum_\alpha\lVert g_\alpha\rVert_2^2
-=\frac{\ell}{L}\operatorname{tr}K.
+=\frac{\ell}{L}\mathrm{tr}K.
 ```
 
-Hence $`\operatorname{tr}K\ge\kappa L/\ell`$. For $`\ell\le L/4`$, the translated parabolic array attains this order. Its total coupling is $`\kappa L\lVert p\rVert_2^2/|\sum_xp_xe^{iqx}|^2`$ for the single profile $`p`$. The positive supported shape has $`\lVert p\rVert_2^2/(\sum_xp_x)^2=\Theta(1/\ell)`$, and the Fourier phase varies by at most $`\pi/2`$ across the arc. A uniform $`O(1)`$ aggregate-coupling budget at fixed gain therefore requires extensive span. At $`\ell<L`$, the Fourier transform of any nonzero profile, after translating its support arc, is a polynomial of degree at most $`\ell-1`$ evaluated at $`L`$ distinct roots of unity. The positive sum of squared Fourier amplitudes defining the Gram eigenvalues then gives $`\operatorname{rank}K\ge L-\ell+1`$. At least that many physical channels are required, since $`K=G^\mathsf{T}G`$. The translated construction uses $`L`$ physical channels, and retaining one Fourier current suffices for one real-mode autocovariance.
+Hence $`\mathrm{tr}K\ge\kappa L/\ell`$. For $`\ell\le L/4`$, the translated parabolic array attains this order. Its total coupling is $`\kappa L\lVert p\rVert_2^2/|\sum_xp_xe^{iqx}|^2`$ for the single profile $`p`$. The positive supported shape has $`\lVert p\rVert_2^2/(\sum_xp_x)^2=\Theta(1/\ell)`$, and the Fourier phase varies by at most $`\pi/2`$ across the arc. A uniform $`O(1)`$ aggregate-coupling budget at fixed gain therefore requires extensive span. At $`\ell\lt L`$, the Fourier transform of any nonzero profile, after translating its support arc, is a polynomial of degree at most $`\ell-1`$ evaluated at $`L`$ distinct roots of unity. The positive sum of squared Fourier amplitudes defining the Gram eigenvalues then gives $`\mathrm{rank}K\ge L-\ell+1`$. At least that many physical channels are required, since $`K=G^\mathsf{T}G`$. The translated construction uses $`L`$ physical channels, and retaining one Fourier current suffices for one real-mode autocovariance.
 
 The preservation statement concerns this gain-normalized covariance under fixed, uninterrupted coupling. It leaves open alternative estimators that fit or invert the monitored dynamics and experimental procedures that switch the measurement off between probes.
 

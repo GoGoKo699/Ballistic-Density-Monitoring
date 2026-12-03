@@ -4,7 +4,7 @@ An ideal continuous detector can couple directly to a density Fourier mode, or a
 
 ## Dynamics and readout
 
-Take a ring of $`L\ge 5`$ spinless fermion sites, indexed modulo $`L`$. The parameter $`J>0`$ sets the hopping rate. A detector labelled $`\alpha`$ couples through a real profile $`g_\alpha`$. All couplings stay on during the observation.
+Take a ring of $`L\ge 5`$ spinless fermion sites, indexed modulo $`L`$. The parameter $`J\gt 0`$ sets the hopping rate. A detector labelled $`\alpha`$ couples through a real profile $`g_\alpha`$. All couplings stay on during the observation.
 
 ```math
 H=-J\sum_{x=0}^{L-1}(c_x^\dagger c_{x+1}+c_{x+1}^\dagger c_x),
@@ -21,13 +21,13 @@ dY_\alpha=2\langle F_\alpha\rangle_c\,dt+dW_\alpha,
 
 Initialize each run in $`\rho_*=I/2^L`$. It is stationary for $`\mathcal L`$. The detector matrix $`G`$ has rows $`g_\alpha`$. We require the physical Gram matrix $`K=G^\mathsf{T}G`$ to be translation invariant, which means $`K_{xy}=K_{0,y-x}`$. Individual channels may have localized profiles. Write $`\lambda_k\ge 0`$ for the eigenvalue of $`K`$ at momentum $`k=2\pi j/L`$. Reality implies $`\lambda_{-k}=\lambda_k`$.
 
-Fix $`q=2\pi/L`$ and require $`\lambda_q=\kappa>0`$, independent of $`L`$. Let $`f`$ be a unit real sine or cosine vector at momentum $`q`$ and let $`A=\sum_x f_x(n_x-\tfrac12)`$. Combining the currents with coefficients $`Gf/\sqrt\kappa`$ yields one unit-noise current with drift $`2\sqrt\kappa\langle A\rangle_c`$. This follows from $`G^\mathsf{T}Gf=\kappa f`$ and $`\|Gf\|_2^2=\kappa`$. The normalized positive-lag covariance is
+Fix $`q=2\pi/L`$ and require $`\lambda_q=\kappa\gt 0`$, independent of $`L`$. Let $`f`$ be a unit real sine or cosine vector at momentum $`q`$ and let $`A=\sum_x f_x(n_x-\tfrac12)`$. Combining the currents with coefficients $`Gf/\sqrt\kappa`$ yields one unit-noise current with drift $`2\sqrt\kappa\langle A\rangle_c`$. This follows from $`G^\mathsf{T}Gf=\kappa f`$ and $`\|Gf\|_2^2=\kappa`$. The normalized positive-lag covariance is
 
 ```math
-C_L(t)=4\operatorname{tr}\big[Ae^{t\mathcal L}(A\rho_*)\big],\qquad t>0.
+C_L(t)=4\mathrm{tr}\big[Ae^{t\mathcal L}(A\rho_*)\big],\qquad t\gt 0.
 ```
 
-In this convention the off-diagonal current covariance density is $`\kappa C_L(t)`$. The continuation to zero lag has $`C_L(0)=1`$ from $`\operatorname{tr}(A^2\rho_*)=1/4`$. The measured current also has its usual white-noise contact term. [Record covariance and estimation](record-readout.md) derives the regression identity and explains how to estimate it with separated time bins.
+In this convention the off-diagonal current covariance density is $`\kappa C_L(t)`$. The continuation to zero lag has $`C_L(0)=1`$ from $`\mathrm{tr}(A^2\rho_*)=1/4`$. The measured current also has its usual white-noise contact term. [Record covariance and estimation](record-readout.md) derives the regression identity and explains how to estimate it with separated time bins.
 
 ## Exact relative-coordinate walk
 
@@ -51,13 +51,13 @@ Define the centered Fourier basis at fixed momentum by
 B_r=L^{-1/2}\sum_x e^{iq(x+r/2)}c_x^\dagger c_{x+r},\qquad B_{r+L}=-B_r.
 ```
 
-Here $`qL=2\pi`$ gives the antiperiodic continuation in the relative coordinate. The physical chain itself is periodic. The basis for $`0\le r<L`$ is orthonormal for the inner product $`4\operatorname{tr}(X^\dagger Y\rho_*)`$. Indeed, for two one-body matrices $`M,N`$, the tracial covariance of their second-quantized operators is $`\operatorname{tr}(M^\dagger N)/4`$. Each $`B_r`$ is traceless and the corresponding one-body matrices have entries on distinct relative diagonals.
+Here $`qL=2\pi`$ gives the antiperiodic continuation in the relative coordinate. The physical chain itself is periodic. The basis for $`0\le r\lt L`$ is orthonormal for the inner product $`4\mathrm{tr}(X^\dagger Y\rho_*)`$. Indeed, for two one-body matrices $`M,N`$, the tracial covariance of their second-quantized operators is $`\mathrm{tr}(M^\dagger N)/4`$. Each $`B_r`$ is traceless and the corresponding one-body matrices have entries on distinct relative diagonals.
 
 The one-body commutator moves either endpoint of the coherence by one site. In this centered basis, the terms increasing $`r`$ combine to $`iJ(e^{-iq/2}-e^{iq/2})B_{r+1}`$, and the terms decreasing $`r`$ have the opposite coefficient. Consequently
 
 ```math
 \mathcal L^\dagger B_r=\frac{v_q}{2}(B_{r+1}-B_{r-1})-d_rB_r,
-\qquad v_q=4J\sin(q/2)>0.
+\qquad v_q=4J\sin(q/2)\gt 0.
 ```
 
 The real sine and cosine modes consist of the $`q`$ block and its conjugate at $`-q`$. These blocks are orthogonal and have equal real return amplitudes. In the $`q`$ block let $`S\lvert r\rangle=\lvert r+1\rangle`$ with $`\lvert r+L\rangle=-\lvert r\rangle`$, and let $`D\lvert r\rangle=d_r\lvert r\rangle`$. The covariance is the return amplitude
@@ -71,7 +71,7 @@ The hopping is skew-adjoint and the damping is nonnegative. The alternative gaug
 
 ## The bare ballistic target
 
-Write $`\tau=v_q t`$ for the scaled lag. At fixed $`\tau>0`$, the observation time grows linearly with $`L`$. With every detector removed from the dynamics, the finite-ring target is
+Write $`\tau=v_q t`$ for the scaled lag. At fixed $`\tau\gt 0`$, the observation time grows linearly with $`L`$. With every detector removed from the dynamics, the finite-ring target is
 
 ```math
 C_L^{(0)}(\tau/v_q)=\frac1L\sum_{j=0}^{L-1}
