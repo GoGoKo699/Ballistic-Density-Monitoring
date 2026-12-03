@@ -1,0 +1,18 @@
+# Ballistic Density Monitoring
+
+> A continuous homodyne protocol that preserves the longest-wavelength bare ballistic density correlation on a free-fermion ring at fixed mode gain, with a sharp lower bound on the physical span of each detector.
+
+## Read by question
+
+- [Overview](README.md): the experiment, threshold, critical regime, and resources.
+- [Scientific account](science/README.md): navigation by result.
+- [Model and walk](science/model-and-walk.md): fixed physical couplings, difference rate and exact one-body reduction.
+- [Locality theorem](science/locality-threshold.md): finite-span damping bound, explicit profiles, ballistic converse and critical crossover.
+- [Recorded covariance](science/record-readout.md): continuously acquired signal, estimator, measurement time and meter budgets.
+- [Bibliography and comparisons](references/RELATED_WORK.md): established background and alternative measurement interfaces.
+- [Learning guide](learning/README.md): source bridge, worked example and 30 milestones.
+- [Verification](verification/README.md): run the finite-matrix checks and interpret their scope.
+
+## Scope
+
+The limits compare raw gain-normalized covariances at fixed measurement gain. A physical system–meter coupling has a spatial span independent of how its output is combined with other currents. The construction assumes an ideal free-fermion ring and fixed real density couplings whose Gram matrix is translation invariant. The critical limit describes the explicit construction and the small-lag obstruction for the class.
